@@ -21,6 +21,8 @@ This project evaluates sales performance, customer demand, and profitability acr
 - **Top Performing Region:** East (26% share | ₹25.95L Sales)
 
 ---
+<img width="1649" height="683" alt="Dashboard" src="https://github.com/user-attachments/assets/1620ca18-9bba-4236-a8e1-13bdef3473d8" />
+
 
 ## 📈 Key Insights & Analysis
 1. **Product Performance:** 
